@@ -29,6 +29,15 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 - Training "bondscoach van de landelijke ruiters": in het Engels en Duits vertaald als bondscoach van de verenigingsruiters. Klopt die betekenis?
 - Statistieken: de oude site gebruikt Google Analytics met CookieYes. Willen we dat op de nieuwe site ook? Dan komt de cookiemelding aan (staat klaar).
 
+## 28 december 2026
+
+**Sponsoren**
+- Feedback: alleen de sponsoren van dit jaar op de site, met de juiste logo's.
+  - Gedaan: de live site toont 18 sponsoren met scherpe logo's. Sponsoren van eerdere jaren staan in Beheer uit, niet gewist.
+  - Les: een logo met witte letters krijgt een eigen donker vlak. Zonder bruikbaar logo tonen we de naam.
+- Feedback: een foto van een trainer die niet meer lesgeeft hoort niet bij de trainers.
+  - Les: controleer bij foto's van mensen of ze er nog bij horen.
+
 ## 18 november 2026
 
 **De site in drie talen**
