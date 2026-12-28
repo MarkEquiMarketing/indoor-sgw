@@ -33,7 +33,8 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 
 **Sponsoren**
 - Feedback: alleen de sponsoren van dit jaar op de site, met de juiste logo's.
-  - Gedaan: de live site toont 18 sponsoren met scherpe logo's. Sponsoren van eerdere jaren staan in Beheer uit, niet gewist.
+  - Gedaan: de live site toont 19 sponsoren met scherpe logo's. Sponsoren van eerdere jaren staan in Beheer uit, niet gewist.
+  - Besluit van Mark: Africhtingstal Fried van Stiphout blijft als stersponsor staan, ook al staat hij niet op de lijst.
   - Les: een logo met witte letters krijgt een eigen donker vlak. Zonder bruikbaar logo tonen we de naam.
 - Feedback: een foto van een trainer die niet meer lesgeeft hoort niet bij de trainers.
   - Les: controleer bij foto's van mensen of ze er nog bij horen.
