@@ -31,6 +31,13 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 
 ## 28 december 2026
 
+**Crossparcours 2026**
+- Feedback: de parcourstekening online, en duidelijk zeggen dat er een verplichte doorgang is.
+  - Gedaan: de schets is strak nagetekend en staat live als pdf. Boven de tekening staat een melding over de verplichte doorgang (VP), in het Nederlands, Duits en Engels.
+  - Les: maak nummers op een tekening zo groot dat je ze ook op een telefoon leest.
+  - Open: naast hindernis 21 staat in de schets een hindernis zonder nummer. Is dat een alternatief?
+  - Open: lengte, tempo en optimumtijd van 2026. De pagina toont nu nog de cijfers van 2025, met uitleg erbij.
+
 **Sponsoren**
 - Feedback: alleen de sponsoren van dit jaar op de site, met de juiste logo's.
   - Gedaan: de live site toont 19 sponsoren met scherpe logo's. Sponsoren van eerdere jaren staan in Beheer uit, niet gewist.
