@@ -37,6 +37,16 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
   - Les: twee soorten lijsten op één pagina krijgen elk een eigen kop die zegt om welke lijst het gaat.
 - Bij een sprong naar een kop blijft er ruimte onder het menu (`scroll-padding-top`), ook op mobiel.
 
+**Uitslagen op naam te zoeken**
+- Wens: naast de pdf's ook een digitale lijst, zodat je je uitslag snel vindt. Er mogen geen fouten in zitten.
+  - Zo werkt het: de site leest de pdf van het secretariaat, rekent elke regel na en vergelijkt de namen met de startlijst. Klopt er een cijfer niet, dan staat alleen de pdf er. Wijkt een naam af, dan beslist het team in Beheer.
+  - De pdf blijft de officiële uitslag en staat er altijd bij. We tonen alleen een plaats als het secretariaat die heeft ingevuld.
+  - Les: cijfers nooit overtypen en nooit zelf een klassement maken.
+
+**Crossparcours: cijfers van vorig jaar eruit**
+- Feedback: "Jouw klasse in 2025" mag weg nu de tekening van 2026 er staat.
+  - Les: oude cijfers alleen tonen zolang er van dit jaar nog niets is. Vult het team de cijfers van 2026 in, dan komt het blok terug.
+
 ## 28 december 2026
 
 **Crossparcours 2026**
@@ -44,7 +54,7 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
   - Gedaan: de schets is strak nagetekend en staat live als pdf. Boven de tekening staat een melding over de verplichte doorgang (VP), in het Nederlands, Duits en Engels.
   - Les: maak nummers op een tekening zo groot dat je ze ook op een telefoon leest.
   - Open: naast hindernis 21 staat in de schets een hindernis zonder nummer. Is dat een alternatief?
-  - Open: lengte, tempo en optimumtijd van 2026. De pagina toont nu nog de cijfers van 2025, met uitleg erbij.
+  - Open: lengte, tempo en optimumtijd van 2026.
 
 **Sponsoren**
 - Feedback: alleen de sponsoren van dit jaar op de site, met de juiste logo's.
