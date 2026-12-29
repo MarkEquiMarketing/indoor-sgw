@@ -42,6 +42,7 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
   - Zo werkt het: de site leest de pdf van het secretariaat, rekent elke regel na en vergelijkt de namen met de startlijst. Klopt er een cijfer niet, dan staat alleen de pdf er. Wijkt een naam af, dan beslist het team in Beheer.
   - De pdf blijft de officiële uitslag en staat er altijd bij. We tonen alleen een plaats als het secretariaat die heeft ingevuld.
   - Les: cijfers nooit overtypen en nooit zelf een klassement maken.
+  - Een nieuwe stand (na dressuur en springen) vervangt de dressuuruitslag van die klasse, want de dressuur staat er ook in. Zo staat niemand er twee keer in. Een code van het secretariaat zoals "3w spr" toont de site als "Uit".
 - Feedback: de filters waren rommelig en niet compleet, en de pdf moest hoger staan.
   - Zo staat het nu: één paneel (`.filter`) met drie velden naast elkaar: zoeken, uitslag en sorteren. Ze werken samen en zijn met één klik te wissen. Elke uitslag heeft een eigen donkere kop met de pdf-knop erin.
   - Les: filters horen bij elkaar in één paneel, met een label boven elk veld. Een download staat bovenaan bij de lijst waar hij bij hoort, nooit eronder.
