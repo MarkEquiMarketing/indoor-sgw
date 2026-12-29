@@ -2,14 +2,6 @@
 
 Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les die altijd geldt, staat ook als regel in `CLAUDE.md`.
 
-## 29 december 2026
-
-**Startlijsten: wedstrijd eerst, trainingen eronder**
-- Feedback: de trainingsstartlijst mag onder de wedstrijd staan, en het moet duidelijk zijn.
-  - Zo staat het nu: eerst "Startlijsten wedstrijd 2026", daaronder "Startlijst trainingen 2026". Bovenaan voor allebei een knop.
-  - Les: twee soorten lijsten op één pagina krijgen elk een eigen kop die zegt om welke lijst het gaat.
-- Bij een sprong naar een kop blijft er ruimte onder het menu (`scroll-padding-top`), ook op mobiel.
-
 ## Open vragen
 
 - Welke sponsoren zijn echt stersponsor? (De indeling op de keuzepagina was een voorbeeld.) De sponsorwand toont nu iedereen even groot.
@@ -36,6 +28,14 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 - Voorzitter: "Friet van Stiphout" op over ons, terwijl de sponsor "Fried van Stiphout" heet. Typfout?
 - Training "bondscoach van de landelijke ruiters": in het Engels en Duits vertaald als bondscoach van de verenigingsruiters. Klopt die betekenis?
 - Statistieken: de oude site gebruikt Google Analytics met CookieYes. Willen we dat op de nieuwe site ook? Dan komt de cookiemelding aan (staat klaar).
+
+## 29 december 2026
+
+**Startlijsten: wedstrijd eerst, trainingen eronder**
+- Feedback: de trainingsstartlijst mag onder de wedstrijd staan, en het moet duidelijk zijn.
+  - Zo staat het nu: eerst "Startlijsten wedstrijd 2026", daaronder "Startlijst trainingen 2026". Bovenaan voor allebei een knop.
+  - Les: twee soorten lijsten op één pagina krijgen elk een eigen kop die zegt om welke lijst het gaat.
+- Bij een sprong naar een kop blijft er ruimte onder het menu (`scroll-padding-top`), ook op mobiel.
 
 ## 28 december 2026
 
