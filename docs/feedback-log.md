@@ -50,6 +50,11 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 **Crossparcours: cijfers van vorig jaar eruit**
 - Feedback: "Jouw klasse in 2025" mag weg nu de tekening van 2026 er staat.
   - Les: oude cijfers alleen tonen zolang er van dit jaar nog niets is. Vult het team de cijfers van 2026 in, dan komt het blok terug.
+  - 's Avonds kwamen de cijfers van 2026 binnen (1.223 m voor elke klasse). Het blok staat er weer, met zeven klassen. De optimale tijd is naar boven afgerond op hele seconden.
+
+**Een nieuwe lijst eerst helemaal nakijken**
+- Een nieuwe startlijst van de cross stopte halverwege, omdat alleen de eerste bladzijde was opgeslagen.
+  - Les: leg een nieuwe lijst altijd naast de vorige. Is hij niet compleet, dan blijft de volledige lijst staan tot de rest er is.
 
 ## 28 december 2026
 
@@ -58,7 +63,6 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
   - Gedaan: de schets is strak nagetekend en staat live als pdf. Boven de tekening staat een melding over de verplichte doorgang (VP), in het Nederlands, Duits en Engels.
   - Les: maak nummers op een tekening zo groot dat je ze ook op een telefoon leest.
   - Open: naast hindernis 21 staat in de schets een hindernis zonder nummer. Is dat een alternatief?
-  - Open: lengte, tempo en optimumtijd van 2026.
 
 **Sponsoren**
 - Feedback: alleen de sponsoren van dit jaar op de site, met de juiste logo's.
