@@ -28,6 +28,15 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 - Training "bondscoach van de landelijke ruiters": in het Engels en Duits vertaald als bondscoach van de verenigingsruiters. Klopt die betekenis?
 - Statistieken: de oude site gebruikt Google Analytics met CookieYes. Willen we dat op de nieuwe site ook? Dan komt de cookiemelding aan (staat klaar).
 
+## 30 december 2026
+
+**Totaaluitslagen online**
+- De vijf totaaluitslagen staan live, op de plek van de stand na dressuur en springen. Elke regel is nagerekend en vergeleken met de pdf.
+- Heeft het secretariaat geen plaatsen ingevuld, dan toont de site de volgorde van de pdf.
+  - Les: staat er geen plaats, sorteer dan niet op rugnummer. Dan staat de beste niet bovenaan.
+- Wie na het springen al uit was, krijgt bij de cross geen 0 meer. Dat leek op een foutloze ronde.
+- "De rest volgt" bovenaan de pagina verdwijnt zodra elke lijst een totaaluitslag is.
+
 ## 29 december 2026
 
 **Startlijsten: wedstrijd eerst, trainingen eronder**
