@@ -17,7 +17,6 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 - Contactformulier: hoe gaat het verzenden? Bijvoorbeeld via Gravity Forms op de WordPress-site, of een kleine functie op Vercel met een mailservice. Nu toont het formulier alleen de bevestiging.
 - Virtual tour: wat komt er onder de video's? Niets (zoals nu), of extra secties?
 - Uitslagen 2024 B pony's: er staan twee versies online (update 2 van december en een van januari). We tonen nu die van januari. Klopt dat?
-- Crossparcours: we tonen de cijfers van 2025 als voorbeeld. Mag dat, of liever leeg tot 2026 bekend is?
 - Vraagprogramma: welke proef is het in de Z?
 - Startlijsten en uitslagen 2026: wie zet ze online, en blijven het pdf's? Dan hoeft er alleen een regel bij in de pagina.
 - Trainingen: de site zegt "€ 30 per uur", het formulier rekent € 30 per aanmelding. Is één training één uur? Dan zeggen we overal "€ 30 per training van een uur".
@@ -55,6 +54,7 @@ Alle feedback op het ontwerp, met wat we ervan leren. Nieuwste bovenaan. Een les
 **Een nieuwe lijst eerst helemaal nakijken**
 - Een nieuwe startlijst van de cross stopte halverwege, omdat alleen de eerste bladzijde was opgeslagen.
   - Les: leg een nieuwe lijst altijd naast de vorige. Is hij niet compleet, dan blijft de volledige lijst staan tot de rest er is.
+  - Afgerond op 30 december: de volledige lijst is nagekeken en staat live.
 
 ## 28 december 2026
 
